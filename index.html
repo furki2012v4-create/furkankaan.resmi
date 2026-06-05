@@ -3,12 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Furkan Music | Resmi Linkler</title>
+    <title>Furkan Kaan | Resmi Web Sitesi</title>
     <style>
-        /* Genel Tasarım Ayarları (Karanlık ve Şık Tema) */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #121212 0%, #1c1c1c 100%);
+            /* Şık sahne/müzik temalı karartılmış arka plan görseli */
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)), url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
             color: #ffffff;
             margin: 0;
             padding: 0;
@@ -17,86 +20,84 @@
             align-items: center;
             min-height: 100vh;
         }
-
         .container {
-            width: 100%;
-            max-width: 450px;
-            padding: 30px 20px;
             text-align: center;
+            max-width: 400px;
+            width: 90%;
+            padding: 40px 20px;
+            box-sizing: border-box;
         }
-
-        /* Profil Kısmı */
-        .profile-img {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            border: 3px solid #ff4757; /* Tarzına göre rengi değiştirebilirsin */
-            object-fit: cover;
-            margin-bottom: 15px;
-        }
-
-        h1 {
-            font-size: 24px;
-            margin: 5px 0;
+        .profile-title {
+            font-size: 26px;
             font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
         }
-
-        p.bio {
+        .profile-bio {
             font-size: 14px;
-            color: #a4b0be;
-            margin-bottom: 30px;
+            color: #cccccc;
+            margin-bottom: 35px;
             line-height: 1.5;
         }
-
-        /* Butonlar */
         .links-container {
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 16px;
         }
-
         .link-btn {
-            background-color: #2f3542;
-            color: white;
+            background: rgba(255, 255, 255, 0.07);
+            color: #ffffff;
             text-decoration: none;
             padding: 16px;
-            border-radius: 12px;
+            border-radius: 30px;
             font-size: 16px;
             font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.15);
             transition: all 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            display: block;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
         }
-
-        /* Butonlara basıldığında veya üzerine gelindiğinde efekt (Sokaktaki adam telefonda basınca hissetsin) */
-        .link-btn:active, .link-btn:hover {
-            background-color: #ff4757; /* Buton aktifleşince kırmızımsı parlayacak */
-            transform: scale(1.02);
-            border-color: transparent;
+        /* Butonların üzerine gelince parlasın */
+        .link-btn:hover {
+            background: #ffffff;
+            color: #121212;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15);
         }
-
-        /* Telif/Alt Bilgi */
         .footer {
             margin-top: 40px;
             font-size: 11px;
-            color: #57606f;
+            color: #777777;
+            letter-spacing: 1px;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <h1>Furkan</h1>
-        <p class="bio">Sokaklardan Dijitale... Canlı performanslarımı kaçırmamak ve orijinal şarkılarıma ulaşmak için takipte kal!</p>
+        <div class="profile-title">Furkan Kaan</div>
+        <div class="profile-bio">Sokaklardan Dijitale... Canlı performanslarımı kaçırmamak ve orijinal şarkılarıma ulaşmak için takipte kal!</div>
 
         <div class="links-container">
-            <a href="YOUTUBE_KANAL_LINKIN" target="_blank" class="link-btn">🔴 YouTube Kanalım</a>
-            <a href="TIKTOK_PROFIL_LINKIN" target="_blank" class="link-btn">🎵 TikTok</a>
-            <a href="INSTAGRAM_PROFIL_LINKIN" target="_blank" class="link-btn">📸 Instagram</a>
+            <!-- DOĞRUDAN UYGULAMA TETİKLEYEN AKILLI DEEP LINKLER -->
+            
+            <!-- YouTube (Android ve iOS Uygulama Tetikleyici) -->
+            <a href="intent://www.youtube.com/@furkankaan.official#Intent;package=com.google.android.youtube;scheme=https;end" target="_blank" class="link-btn">🔴 YouTube Kanalım</a>
+            
+            <!-- Spotify (Uygulama Tetikleyici) -->
+            <a href="spotify:artist:2KONQgaBRkGVPGzW4EVlZM" target="_blank" class="link-btn">🎵 Spotify'da Dinle</a>
+            
+            <!-- TikTok (Uygulama Tetikleyici) -->
+            <a href="snssdk1128://user/profile/furkankaan.resmi" target="_blank" class="link-btn">🎵 TikTok</a>
+            
+            <!-- Instagram (Uygulama Tetikleyici) -->
+            <a href="instagram://user?username=furkankaan.resmi" target="_blank" class="link-btn">📸 Instagram</a>
         </div>
 
         <div class="footer">
-            © 2026 Furkan Music. Tüm Hakları Saklıdır.
+            &copy; 2026 Furkan Music. Tüm Hakları Saklıdır.
         </div>
     </div>
 
