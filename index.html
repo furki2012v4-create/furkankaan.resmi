@@ -7,7 +7,6 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            /* Arka plana senin yüklediğin efsane fotoğrafı çakıyoruz */
             background: linear-gradient(rgba(0, 0, 0, 0.70), rgba(0, 0, 0, 0.85)), url('WhatsApp Image 2026-06-05 at 11.15.41.jpeg');
             background-size: cover;
             background-position: center;
@@ -27,7 +26,6 @@
             padding: 30px 20px;
             box-sizing: border-box;
         }
-        /* Profil Fotoğrafı Ayarı */
         .profile-img {
             width: 120px;
             height: 120px;
@@ -86,7 +84,6 @@
 <body>
 
     <div class="container">
-        <!-- Aynı yüklediğin resmi buraya yuvarlak profil fotoğrafı olarak da çektik -->
         <img src="WhatsApp Image 2026-06-05 at 11.15.41.jpeg" alt="Furkan Kaan" class="profile-img">
         
         <div class="profile-title">Furkan Kaan</div>
@@ -95,7 +92,10 @@
         <div class="links-container">
             <a href="intent://www.youtube.com/@furkankaan.official#Intent;package=com.google.android.youtube;scheme=https;end" target="_blank" class="link-btn">🔴 YouTube Kanalım</a>
             <a href="spotify:artist:2KONQgaBRkGVPGzW4EVlZM" target="_blank" class="link-btn">🎵 Spotify'da Dinle</a>
-            <a href="snssdk1128://user/profile/furkankaan.resmi" target="_blank" class="link-btn">🎵 TikTok</a>
+            
+            <!-- TikTok Butonu Yeni Derin Link Yapısı -->
+            <a href="intent://www.tiktok.com/@furkankaan.resmi#Intent;package=com.zhiliaoapp.musically;scheme=https;end" target="_blank" class="link-btn">🎵 TikTok</a>
+            
             <a href="instagram://user?username=furkankaan.resmi" target="_blank" class="link-btn">📸 Instagram</a>
         </div>
 
